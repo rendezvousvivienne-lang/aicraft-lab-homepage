@@ -7,6 +7,14 @@
     <meta name="description" content="AIクラフト研究所の公式ホームページ。AI生成サービス「ULTIMATE AI STUDIO」、実務ツールの店「ミエルカ」、開発中のキャバ恋、検討中の複数AI協調プラットフォーム「Independent AI Platform」、KDPへ提出済みの絵本『ミルと あかい ふうせん』の5つの取り組みを紹介します。各サービスの詳細は、それぞれのページでご覧いただけます。" />
     <link rel="icon" href="data:," />
     <title>AIクラフト研究所 ホームページ</title>
+    <!-- Google Analytics 4 (AIクラフト研究所 HP) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-SWLQBVLK6R"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-SWLQBVLK6R', { send_page_view: false });
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;800&family=Noto+Sans+JP:wght@400;500;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet" />
@@ -857,6 +865,13 @@
             if (!v.hidden && v.getAttribute("data-title")) {
               document.title = v.getAttribute("data-title");
             }
+          if (window.gtag) {
+            window.gtag("event", "page_view", {
+              page_title: document.title,
+              page_location: window.location.href,
+              page_path: view === "top" ? "/" : "/" + view
+            });
+          }
           });
           navLinks.forEach(function (a) {
             if (a.getAttribute("data-nav") === view) {
