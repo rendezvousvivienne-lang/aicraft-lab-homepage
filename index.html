@@ -102,6 +102,11 @@
         font-family: "Shippori Mincho", "Hiragino Mincho ProN", serif; font-size: 15.5px;
       }
       .topnav a[aria-current="page"] { color: var(--ink); font-weight: 700; box-shadow: inset 0 -2px 0 0 var(--teal); }
+      .topnav select {
+        margin-left: auto; min-height: 36px; padding: 0 8px;
+        font: inherit; font-size: 13.5px; color: var(--ink);
+        background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
+      }
 
       /* ---------- views (pages) ---------- */
       .view[hidden] { display: none; }
@@ -350,6 +355,10 @@
         <a href="#/platform" data-nav="platform">Independent AI Platform</a>
         <a href="#/book" data-nav="book">絵本『ミルと あかい ふうせん』</a>
         <a href="#about">研究所について</a>
+        <select id="langSelect" aria-label="Language / 言語">
+          <option value="ja">日本語</option>
+          <option value="en">English</option>
+        </select>
       </div>
     </nav>
 
@@ -840,6 +849,9 @@
     </footer>
 
     <script>
+      window.I18N = {"en": {"AIクラフト研究所の公式ホームページ。AI生成サービス「ULTIMATE AI STUDIO」、実務ツールの店「ミエルカ」、開発中のキャバ恋、検討中の複数AI協調プラットフォーム「Independent AI Platform」、KDPへ提出済みの絵本『ミルと あかい ふうせん』の5つの取り組みを紹介します。各サービスの詳細は、それぞれのページでご覧いただけます。": "The official website of AI Craft Laboratory. We present five projects: ULTIMATE AI STUDIO, an AI generation service; Mieruca, a shop for practical business tools; Kyaba-Koi, a dating game in development; Independent AI Platform, a multi-AI orchestration platform under consideration; and the picture book 'Miru and the Red Balloon', submitted to KDP. See each project page for details.", "AIクラフト研究所 ホームページ": "AI Craft Laboratory — Official Site", "サイトメニュー": "Site menu", "AIクラフト研究所": "AI Craft Laboratory", "ミエルカ": "Mieruca", "キャバ恋": "Kyaba-Koi", "絵本『ミルと あかい ふうせん』": "Picture Book 'Miru and the Red Balloon'", "研究所について": "About Us", "AIでつくる、仕事の道具と物語。": "Tools for work, and stories, made with AI.", "取り組みの現在の状態": "Current Status of Our Projects", "2026.12.08 時点": "As of Dec 8, 2026", "営業中": "Now Open", "ミエルカ｜数字が見える道具店": "Mieruca | Tools That Make Your Numbers Visible", "BOOTHで販売中": "On sale at BOOTH", "公開準備中": "Coming Soon", "AI生成サービス": "AI Generation Service", "開発中": "In Development", "恋愛シミュレーション": "Dating Simulation Game", "検討中": "Under Consideration", "複数AI協調プラットフォーム": "Multi-AI Orchestration Platform", "KDPへ提出済み": "Submitted to KDP", "絵本（ミルシリーズ第1巻）": "Picture book (Miru Series, Vol. 1)", "5つの取り組み": "Our Five Projects", "研究所が運営する5つの事業です。各カードから、サービスの詳しいページへ進めます。": "The five projects run by our laboratory. Each card leads to a detailed page.", "中央の入力窓から、表計算・文書・スライド・画像・動画・音楽など多様な成果物が枝分かれするイラスト": "Illustration of many kinds of deliverables — spreadsheets, documents, slides, images, video and music — branching out from a central input box", "目的を入力すると、最適なAIを選んで成果物を生成するAI生成サービス。Excel・Word・画像・動画など9種類の成果物に対応します。": "An AI generation service: enter what you want to make, and it selects the best AI and produces the deliverable. Nine kinds of deliverables, including Excel, Word, images and video.", "詳しいページを見る →": "See details →", "集計グラフを表示したノートパソコン、書類、電卓、コイントレーを上から見たイラスト": "Illustration, seen from above, of a laptop showing summary charts, documents, a calculator and a coin tray", "お金・書類・在庫の数字がひと目で見える表計算ツールの店。全8点をBOOTHで販売中、無料の3点から試せます。": "A shop for spreadsheet tools that make money, documents and inventory numbers visible at a glance. All 8 products are on sale at BOOTH — start with the 3 free ones.", "シャンデリアが灯る高級キャバクラの店内で、ドレス姿のキャストが笑顔で語らうイラスト": "Illustration of cast members in dresses chatting with smiles inside an upscale cabaret club lit by chandeliers", "実店舗そっくりのキャバクラを舞台に、キャストと恋人になることを目指す恋愛シミュレーション。キャスト14名・イベント101本を開発中です。": "A dating simulation set in a cabaret club just like a real one, where you aim to become partners with a cast member. In development, with 14 cast members and 101 events.", "中央の統合管理ハブに複数のAIが接続し、検証の盾やチェック済みの成果物が並ぶイラスト": "Illustration of multiple AIs connected to a central management hub, with verification shields and checked deliverables", "目的を伝えると、複数のAIが分担・検証しながら自律的に作業を進めるプラットフォームの構想。構想・検証段階です。": "A concept for a platform where, once you state your goal, multiple AIs divide the work, verify each other and proceed autonomously. Currently at the concept and validation stage.", "絵本『ミルと あかい ふうせん』の表紙。花畑で赤い風船を持つ、青いリボンの白い子猫ミルの水彩画": "Cover of the picture book 'Miru and the Red Balloon': a watercolor of Miru, a white kitten with a blue ribbon, holding a red balloon in a field of flowers", "白い子猫ミルが赤い風船を追いかける、水彩で描く小さな冒険の絵本。全24ページの本編が完成し、Kindle（KDP）へ提出しました。": "A small adventure picture book in watercolor, in which Miru, a white kitten, chases a red balloon. The 24-page main story is complete and has been submitted to Kindle (KDP).", "利用者へのお知らせ": "Announcements", "絵本『ミルと あかい ふうせん』をKindle（KDP）へ提出しました。": "We submitted the picture book 'Miru and the Red Balloon' to Kindle (KDP).", "絵本『ミルと あかい ふうせん』（全24ページ）が完成しました。Kindleでの出版に向けて準備中です。": "The picture book 'Miru and the Red Balloon' (24 pages) is complete. We are preparing to publish it on Kindle.", "BOOTHショップ「ミエルカ｜数字が見える道具店」が営業中です。全8商品（無料3点・有料5点）を公開しています。": "Our BOOTH shop 'Mieruca | Tools That Make Your Numbers Visible' is open. All 8 products (3 free, 5 paid) are available.", "v0.6.43を納品し、公開準備中です。ドメイン ultimate-ai-studio.com を取得しました。": "We delivered v0.6.43 and are preparing for release. We acquired the domain ultimate-ai-studio.com.", "「キャバクラで彼女を作るゲーム」は開発中です。キャスト14名・イベント101本がそろい、公開に向けて準備を進めています。": "The 'find a girlfriend at a cabaret club' game is in development. Its 14 cast members and 101 events are ready, and we are preparing for release.", "新しいサービスとして検討を開始しました。構想・検証段階で、提供条件は未定です。": "We began considering it as a new service. It is at the concept and validation stage, and offering terms are not yet decided.", "← TOPへ戻る": "← Back to Top", "「何を作りたいか」という目的を入力すると、最適なAIを選んで成果物を生成するサービスです。 AIモデルを選ぶ知識がなくても、欲しい成果物の種類を指定するだけで完成品が得られます。対応する成果物は9種類、窓口はひとつです。": "A service that, when you enter what you want to make, selects the best AI and generates the deliverable. You do not need to know which AI model to choose — just specify the kind of deliverable you want. Nine kinds of deliverables, one single point of contact.", "生成できる成果物は9種類です。": "Nine kinds of deliverables can be generated:", "画像": "Images", "音声": "Audio", "動画": "Video", "音楽": "Music", "文字起こし": "Transcription", "状態": "Status", "利用方式": "Pricing Model", "クレジット方式": "Credit-based", "クレジットは事前に購入し、使うたびに消費する方式です。有効期限はありません。": "Credits are purchased in advance and consumed as you use the service. They never expire.", "ミエルカ｜数字が見える道具店｜AIクラフト研究所": "Mieruca | Tools That Make Your Numbers Visible | AI Craft Laboratory", "実務ツールの店": "Practical Business Tools Shop", "数字が見える道具店 — MIERUCA WORKS": "Tools That Make Your Numbers Visible — MIERUCA WORKS", "お金・書類・在庫の数字がひと目で見えるようになる、表計算ベースの実務ツールを販売するBOOTHの店です。 入力すると自動で集計されるシートや、発行するだけの書類テンプレートを揃えています。有料5点・無料3点の全8点を販売中です。まずは無料の3点から試せます。": "A BOOTH shop selling spreadsheet-based practical tools that make money, document and inventory numbers visible at a glance. We offer sheets that total up automatically as you type, and document templates that are ready to issue. All 8 products (5 paid, 3 free) are on sale — start with the 3 free ones.", "商品の絞り込み": "Filter products", "すべて（8点）": "All (8)", "有料（5点）": "Paid (5)", "無料（3点）": "Free (3)", "有料": "Paid", "お金管理パック": "Money Management Pack", "売上・経費の入力から月別・カテゴリ別の自動集計、販売手数料と手取りの計算、申告準備までをまとめた7シートのセット": "A 7-sheet set covering everything from entering sales and expenses to automatic monthly and category totals, sales-fee and take-home calculations, and tax-filing preparation", "見積書・請求書・納品書・領収書 4書類セット": "Quotation, Invoice, Delivery Note & Receipt — 4-Document Set", "取引先情報を一度入れれば4種類の書類に反映される、発行業務の基本セット": "Enter client details once and they flow into all 4 document types — the basic set for issuing business documents", "在庫管理シート": "Inventory Management Sheet", "入出庫を記録すると現在庫と発注の目安が自動で見える在庫管理シート": "Record stock in and out, and current stock levels and reorder points become visible automatically", "年間収支計画シート": "Annual Income & Expense Planning Sheet", "月ごとの売上と経費の計画を立て、実績との差が見える年間計画シート": "Plan monthly sales and expenses, and see the gap against actual results", "人件費から決める見積単価計算ツール": "Quote Unit-Price Calculator Based on Labor Costs", "人件費と目標利益から、見積に使う単価を逆算する計算ツール": "A calculator that works backward from labor costs and target profit to the unit price for your quotes", "無料": "Free", "請求書テンプレート": "Invoice Template", "消費税10%対応、そのまま発行できる請求書のテンプレート": "An invoice template ready to issue as-is, with 10% consumption tax support", "見積書テンプレート": "Quotation Template", "項目と数量を入れるだけで合計と税額が計算される見積書のテンプレート": "A quotation template that calculates totals and tax when you enter items and quantities", "決算・申告準備チェックリスト": "Year-End Closing & Tax Filing Checklist", "法人の決算・申告準備に必要な確認項目15件をまとめたチェックリスト": "A checklist of the 15 items a company needs to check when preparing year-end closing and tax filing", "BOOTHの店を見る": "Visit the BOOTH Shop", "mieruca-works.booth.pm で全商品を販売中です。": "All products are on sale at mieruca-works.booth.pm.", "キャバ恋｜AIクラフト研究所": "Kyaba-Koi | AI Craft Laboratory", "ゲーム開発": "Game Development", "キャバクラで彼女を作るゲーム": "Find a Girlfriend at a Cabaret Club", "常連客として店に通い、キャストと恋人になることを目指す恋愛シミュレーションゲームです。 目指すのは「実店舗そっくり」であること。料金体系もキャストの水準も実際のお店に合わせ、 違うのは「実際に通う代わりにゲームの中で出会う」という点だけです。会話はAIが受け持ち、キャストは声と表情で応えます。人と話しているようなやり取りを目指しています。": "A dating simulation game in which you visit a cabaret club as a regular customer and aim to become partners with a cast member. Our goal is to make it just like a real club: the pricing and the caliber of the cast match real establishments, and the only difference is that you meet in the game instead of visiting in person. Conversations are handled by AI, and the cast respond with voice and facial expressions — we aim for exchanges that feel like talking with a real person.", "好感度の仕組みがこのゲームの核です。関係が浅いうちは、来店の頻度・使うお金・プレゼントが好感度を上げます。 しかし関係が深まると、同じ行動が「無理をしていないか」という心配や負担に変わっていく—— 女性心理を4段階で再現するモデルを採用し、段階ごとに効く行動（連絡、アフター（お店の外で会う約束）、店外デート、自宅への招待）が移り変わります。": "The affection system is the core of this game. While a relationship is still shallow, visit frequency, spending and gifts raise affection. But as the relationship deepens, those same actions can turn into worry and pressure — 'is he overdoing it?' We use a model that reproduces female psychology in four stages, and the actions that work change at each stage: staying in touch, after-hours meetups (promising to meet outside the club), dates outside the club, and invitations home.", "キャスト": "Cast", "14名（10名が登場中、4名は近日公開）": "14 (10 available now, 4 coming soon)", "イベント": "Events", "全101本（10段階）": "101 in total (10 stages)", "選択肢": "Choices", "各イベント5択": "5 choices per event", "公開形態": "Release Format", "ダウンロード無料 ＋ アプリ内課金": "Free download + in-app purchases", "最初の3名": "The First Three", "美人系": "The Beauty", "麗奈": "Reina", "ゆあ": "Yua", "かわいい系": "The Cutie", "リア": "Ria", "ギャル系": "The Gal", "残りのキャスト": "Remaining cast", "さくら": "Sakura", "シオン": "Shion", "みお": "Mio", "雪乃": "Yukino", "あいり": "Airi", "ほのか": "Honoka", "なな": "Nana", "…全10名が順次登場": "…all 10 appear in turn", "目的を伝えるだけで、複数のAIが分担・検証しながら成果物を作る、自律実行プラットフォームの構想です。": "A concept for an autonomous execution platform: just state your goal, and multiple AIs divide the work, verify each other and produce the deliverable.", "基本思想は、独立性・協調性・自律性・信頼性・学習性の5つです。 特定のAIに依存せず（独立性）、複数のAIが役割を分担し（協調性）、指示を受けたら自ら段取りを組んで進め（自律性）、 検証の根拠を示して信頼を担保し（信頼性）、過去の履歴から学んで次に活かす（学習性）ことを目指します。": "Its five guiding principles are independence, coordination, autonomy, reliability and learning: not depending on any single AI (independence); multiple AIs sharing roles (coordination); planning and proceeding on their own once instructed (autonomy); showing the evidence behind verification to earn trust (reliability); and learning from past history to improve next time (learning).", "処理の流れ（構想）": "How It Works (Concept)", "目的・業務指示": "Goal / Work Order", "利用者が作りたいもの、任せたい業務を伝える": "The user states what they want made, or the work they want done", "統合管理・タスク分解・AI選択": "Coordination, Task Breakdown & AI Selection", "IAPが作業を分解し、難易度・精度・速度・費用に応じて担当AIを選ぶ": "IAP breaks the work down and selects the AI in charge according to difficulty, accuracy, speed and cost", "複数AIによる分担実行": "Execution Shared by Multiple AIs", "調査・設計・制作・実装を、それぞれの得意なAIが担当する": "Research, design, production and implementation are each handled by the AI best suited to them", "独立検証・修正・承認": "Independent Verification, Revision & Approval", "作ったAIとは独立した検証を行い、問題があれば修正し、利用者の承認を得る": "Verification independent of the AI that made it; problems are fixed, and the user's approval is obtained", "成果物・業務処理結果の返却": "Delivery of Results", "検証を経た成果物や、業務処理の結果を利用者に返す": "The verified deliverable, or the result of the work, is returned to the user", "主要機能（構想）": "Key Features (Concept)", "Capability Discovery（能力の探索）": "Capability Discovery", "Dynamic Model Routing（動的なモデル選択）": "Dynamic Model Routing", "Independent Blind Review（独立したブラインド検証）": "Independent Blind Review", "Evidence-Based Consensus（根拠に基づく合意）": "Evidence-Based Consensus", "Failure Recovery（失敗からの復旧）": "Failure Recovery", "Learning from History（履歴からの学習）": "Learning from History", "Autonomous Execution（自律実行）": "Autonomous Execution", "検討中（構想・検証段階）": "Under consideration (concept & validation stage)", "今後の開発": "Future Development", "複数AIの連携、動的なモデル選択、AI同士の相互検証、完全な自律実行、商用課金": "Multi-AI coordination, dynamic model routing, mutual verification between AIs, full autonomous execution, commercial billing", "接続候補": "Connection Candidates", "ChatGPT、Claude、Gemini、Codex、Copilot、Museなど（すべての接続が実装済みではありません）": "ChatGPT, Claude, Gemini, Codex, Copilot, Muse and others (not all connections are implemented yet)", "将来の提供候補": "Future Offering Candidates", "企画では22領域が将来の提供候補として挙げられています。いずれも検討中の候補であり、提供が決まった機能ではありません。": "The plan lists 22 areas as future offering candidates. All are candidates under consideration, not features decided for release.", "統合AIチャット": "Unified AI Chat", "AIシステム開発": "AI System Development", "Webサイト制作": "Website Creation", "コードレビュー": "Code Review", "セキュリティ分析": "Security Analysis", "文書作成": "Document Writing", "資料作成": "Presentation Materials", "表計算": "Spreadsheets", "データ分析": "Data Analysis", "画像生成": "Image Generation", "市場・競合調査": "Market & Competitor Research", "経営・事業計画": "Business Planning", "営業支援": "Sales Support", "教育支援": "Education Support", "翻訳": "Translation", "業務自動化": "Business Automation", "ナレッジ管理": "Knowledge Management", "プロジェクト管理": "Project Management", "意思決定支援": "Decision Support", "AIエージェント管理": "AI Agent Management", "ほか": "and more", "絵本": "Picture Book", "ミルと あかい ふうせん": "Miru and the Red Balloon", "登場人物": "Characters", "ミル（白い子猫・青いリボン）": "Miru (white kitten, blue ribbon)", "モカ（うさぎ）": "Moka (rabbit)", "ソラ（小鳥）": "Sora (little bird)", "ページ数": "Pages", "全24ページ": "24 pages", "対象年齢": "Ages", "3〜6歳": "Ages 3–6", "シリーズ": "Series", "ミルシリーズ第1巻": "Miru Series, Vol. 1", "出版先": "Platform", "価格（予定）": "Price (planned)", "印税（予定）": "Royalty (planned)", "KDPセレクト（予定）": "KDP Select (planned)", "登録予定（Kindle Unlimited対象）": "To be enrolled (Kindle Unlimited eligible)", "AIクラフト研究所は、生成AIを「作る力」に変える制作拠点です。 目的を伝えると成果物が生まれるAIサービス、数字が見える実務ツールの販売、 実店舗そっくりのキャバクラを舞台にしたゲーム開発、 複数のAIが協調して働くプラットフォームの検討、 そして白い子猫の冒険を描いた絵本の出版準備——5つの取り組みを進めています。 このサイトは、そのすべての取り組みを束ねる本拠地です。各サービスの詳しい内容は、それぞれのページで紹介しています。": "AI Craft Laboratory is a creative studio that turns generative AI into the power to make things. We are working on five projects: an AI service that produces deliverables when you state your goal; sales of practical tools that make numbers visible; development of a game set in a cabaret club just like a real one; consideration of a platform where multiple AIs work in coordination; and preparation to publish a picture book about a white kitten's adventure. This site is the home base that brings all of them together. Each project's page introduces it in detail.", "AIクラフト研究所は、生成AIを使ってサービス・道具・エンターテインメントを作る制作拠点の屋号です。 ULTIMATE AI STUDIO（AI生成サービス）、ミエルカ（実務ツールの販売）、キャバ恋（ゲーム開発）、 Independent AI Platform（複数AI協調プラットフォームの検討）、絵本『ミルと あかい ふうせん』（絵本の出版準備）の5つの取り組みを、ここにまとめて公開しています。": "AI Craft Laboratory is the trade name of a creative studio that uses generative AI to make services, tools and entertainment. We present five projects here: ULTIMATE AI STUDIO (AI generation service), Mieruca (practical tools shop), Kyaba-Koi (game development), Independent AI Platform (a multi-AI orchestration platform under consideration), and the picture book 'Miru and the Red Balloon' (picture book publication).", "共通しているのは「AIに作らせて終わり」にしないことです。成果物の正確さ、数字の正しさ、 遊んだときの手触りまでを人の目で確かめてから世に出す——その検証の積み重ねを、研究所と名乗る理由としています。": "What they all share is that we never stop at 'the AI made it'. We check with human eyes — the accuracy of the output, the correctness of the numbers, and even how it feels to play — before releasing anything. That accumulation of verification is why we call ourselves a laboratory.", "ULTIMATE AI STUDIO｜AIクラフト研究所": "ULTIMATE AI STUDIO | AI Craft Laboratory", "Independent AI Platform｜AIクラフト研究所": "Independent AI Platform | AI Craft Laboratory", "利用者が目的や業務指示を出すと、IAPが全体を統合管理し、作業を分解して、担当するAIを選ぶ—— 複数のAIが協調して働く、自律実行プラットフォームの構想です。 選ばれたAIが調査・設計・制作・実装を分担し、作ったAIとは別の立場からの独立検証と修正、 利用者の承認を経て、成果物や業務処理の結果を返します。": "When a user gives a goal or a work order, IAP coordinates the whole, breaks the work down and selects the AIs in charge — a concept for an autonomous execution platform where multiple AIs work in coordination. The selected AIs share research, design, production and implementation; after independent verification and revision from a standpoint separate from the AI that made it, and with the user's approval, the deliverable or work result is returned.", "絵本『ミルと あかい ふうせん』｜AIクラフト研究所": "Picture Book 'Miru and the Red Balloon' | AI Craft Laboratory", "副題は「こねこと ふうせんの 小さな ぼうけん」。ミルシリーズの第1巻です。 青いリボンの白い子猫ミルが、大好きな赤い風船を追いかけて冒険に出ます。 途中で出会ううさぎのモカと小鳥のソラに助けてもらいながら、風船を取り戻すまでの小さな物語を、水彩の場面8つで描きました。巻末には次巻の予告も入り、ミルの物語はシリーズで広がっていきます。": "Subtitled 'A Kitten and a Balloon's Little Adventure', this is Volume 1 of the Miru Series. Miru, a white kitten with a blue ribbon, sets off on an adventure chasing her beloved red balloon. With help from Moka the rabbit and Sora the little bird, whom she meets along the way, she works to get her balloon back — a small story told in eight watercolor scenes. A preview of the next volume appears at the end, and Miru's story continues across the series.", "本編には、登場人物の紹介ページ、絵の中のものを探す「さがしてみよう」クイズのページ、 シリーズ次巻の予告ページ、奥付が入っています。全24ページの本編版は完成し、全ページを確認済みです（2026年12月2日）。": "The book includes a character introduction page, a 'Let's Find It!' seek-and-find quiz page, a preview of the next volume in the series, and a colophon. The 24-page main edition is complete, and every page has been checked (December 2, 2026).", "価格・印税・KDPセレクト登録はいずれも現時点の方針（予定）です。第1巻は2026年12月4日にKindle（KDP）へ提出しました。 その後の展開として、BOOTHでの絵本専門ショップの開設、シリーズ3冊セット、名入れ版の制作も構想していますが、 いずれも後の段階の構想であり、決まった予定ではありません。": "The price, royalty and KDP Select enrollment are all current plans (subject to change). Volume 1 was submitted to Kindle (KDP) on December 4, 2026. As future developments, we are also envisioning a dedicated picture-book shop on BOOTH, a three-book series set, and a personalized name edition — but all of these are ideas for a later stage, not decided plans.", "運営：AIクラフト研究所": "Operated by AI Craft Laboratory", "掲載している状態・価格は2026年12月8日時点の情報です。": "Statuses and prices shown are as of December 8, 2026.", "Independent AI Platform（IAP）": "Independent AI Platform (IAP)", "Kindle（KDP）": "Kindle (KDP)"}};
+    </script>
+    <script>
       (function () {
         /* ---------- ページ切り替え（TOP＋5つの独立ページ） ---------- */
         /* 表示の切り替えは、リンクをクリックしたその場で行う。
@@ -865,14 +877,14 @@
             if (!v.hidden && v.getAttribute("data-title")) {
               document.title = v.getAttribute("data-title");
             }
+          });
           if (window.gtag) {
             window.gtag("event", "page_view", {
               page_title: document.title,
               page_location: window.location.href,
-              page_path: view === "top" ? "/" : "/" + view
+              page_path: (document.documentElement.lang === "en" ? "/en" : "") + (view === "top" ? "/" : "/" + view)
             });
           }
-          });
           navLinks.forEach(function (a) {
             if (a.getAttribute("data-nav") === view) {
               a.setAttribute("aria-current", "page");
@@ -885,6 +897,54 @@
             if (about) { about.scrollIntoView(); return; }
           }
           window.scrollTo(0, 0);
+        }
+
+        /* ---------- Language switching (ja/en; ko/de can be added as dictionaries) ---------- */
+        var i18nTextNodes = [];
+        var i18nAttrNodes = [];
+        function i18nNormalize(s) { return s.replace(/\s+/g, " ").trim(); }
+        (function collectI18n() {
+          var walker = document.createTreeWalker(document, NodeFilter.SHOW_TEXT, {
+            acceptNode: function (n) {
+              if (!n.nodeValue || !n.nodeValue.trim()) { return NodeFilter.FILTER_REJECT; }
+              var p = n.parentNode;
+              if (!p || p.nodeName === "SCRIPT" || p.nodeName === "STYLE") { return NodeFilter.FILTER_REJECT; }
+              return NodeFilter.FILTER_ACCEPT;
+            }
+          });
+          var node;
+          while ((node = walker.nextNode())) { i18nTextNodes.push({ node: node, ja: node.nodeValue }); }
+          document.querySelectorAll("[data-title], [aria-label], img[alt]").forEach(function (el) {
+            ["data-title", "aria-label", "alt"].forEach(function (attr) {
+              if (el.hasAttribute(attr)) { i18nAttrNodes.push({ el: el, attr: attr, ja: el.getAttribute(attr) }); }
+            });
+          });
+          var meta = document.querySelector('meta[name="description"]');
+          if (meta) { i18nAttrNodes.push({ el: meta, attr: "content", ja: meta.getAttribute("content") }); }
+        })();
+        function applyLanguage(lang) {
+          var dict = (window.I18N || {})[lang] || null;
+          i18nTextNodes.forEach(function (e) {
+            if (lang === "ja") { e.node.nodeValue = e.ja; return; }
+            if (!dict) { return; }
+            var en = dict[i18nNormalize(e.ja)];
+            if (!en) { return; }
+            var lead = (e.ja.match(/^\s*/) || [""])[0];
+            var trail = (e.ja.match(/\s*$/) || [""])[0];
+            e.node.nodeValue = lead + en + trail;
+          });
+          i18nAttrNodes.forEach(function (e) {
+            if (lang === "ja") { e.el.setAttribute(e.attr, e.ja); return; }
+            if (!dict) { return; }
+            var en = dict[i18nNormalize(e.ja)];
+            if (en) { e.el.setAttribute(e.attr, en); }
+          });
+          document.documentElement.lang = lang;
+          var sel = document.getElementById("langSelect");
+          if (sel) { sel.value = lang; }
+          try { localStorage.setItem("aclab-lang", lang); } catch (err) {}
+          var cur = document.querySelector('.view:not([hidden])');
+          if (cur && cur.getAttribute("data-title")) { document.title = cur.getAttribute("data-title"); }
         }
 
         function parseHash(hash) {
@@ -930,8 +990,28 @@
           }
         });
 
+        var startLang = "ja";
+        try {
+          startLang = localStorage.getItem("aclab-lang") || ((navigator.language || "ja").toLowerCase().indexOf("en") === 0 ? "en" : "ja");
+        } catch (err) {}
+        if (startLang !== "ja") { applyLanguage(startLang); }
+
         var initial = parseHash(location.hash);
         showView(initial.view, initial.toAbout);
+
+        var langSel = document.getElementById("langSelect");
+        if (langSel) {
+          langSel.addEventListener("change", function () {
+            applyLanguage(langSel.value);
+            if (window.gtag) {
+              window.gtag("event", "page_view", {
+                page_title: document.title,
+                page_location: window.location.href,
+                page_path: (document.documentElement.lang === "en" ? "/en" : "") + (currentView === "top" ? "/" : "/" + currentView)
+              });
+            }
+          });
+        }
 
         /* ---------- ミエルカ商品の絞り込み ---------- */
         var buttons = document.querySelectorAll(".filter button");
